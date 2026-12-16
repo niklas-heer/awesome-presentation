@@ -1,9 +1,13 @@
 # awesome-presentation
 
+[Browse the talks](https://talks.nheer.io/#demo). Step through 117 slides on Git, C++ operators, Linux servers and transactions, or read the [2016](https://talks.nheer.io/#dvocc16) and [2017](https://talks.nheer.io/#dvoc17) Caddy session notes.
+
+See the [website guide](website/README.md) for the player, old slide links and deployment.
+
 ## Why this project
 It is always better to share things and this is a way to share my talks with the world and hopefully someone can get use out of it. Enjoy! :)
 
-## Technology used
+## Original presentation stack
 
 * UI Framework: https://getmdl.io/
 * Jquery: http://jquery.com/
